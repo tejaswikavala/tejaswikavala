@@ -8,7 +8,7 @@ I'm an undergraduate student at **National Institute of Technology Mizoram**, in
 
 ## 🎓 Education
 - **National Institute of Technology Mizoram**
-- Bachelor of Technology
+- Degree: Bachelor of Technology
 - Branch: Mathematics and Computing
 Expected Graduation: 2028
 
