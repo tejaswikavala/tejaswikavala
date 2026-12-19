@@ -1,39 +1,39 @@
 # Hi, I'm Tejaswi Kavala 👋
 
- ## B.Tech Student | Technology Enthusiast | Lifelong Learner
+### Mathematics & Computing Undergraduate | Research Intern | Technology Enthusiast
 
-Welcome to my GitHub profile!
+I'm an undergraduate student at **National Institute of Technology Mizoram**, pursuing B.Tech in Mathematics and Computing.
 
-I'm an undergraduate student at **National Institute of Technology Mizoram**, interested in exploring technology, developing practical solutions, and continuously learning new skills.
+I'm interested in applying computational methods to real-world problems, exploring Artificial Intelligence and Machine Learning, and developing practical technical skills through research and projects.
 
 ## 🎓 Education
-- **National Institute of Technology Mizoram**
-- Degree: Bachelor of Technology
-- Branch: Mathematics and Computing
-Expected Graduation: 2028
+
+- **Institution:** National Institute of Technology Mizoram
+- **Degree:** Bachelor of Technology (B.Tech)
+- **Branch:** Mathematics and Computing
+- **Expected Graduation:** 2028
 
 ## 🔬 Research Experience
 
-### IIT Madras — Research Intern
-**Project: Teleoperation-Based Control of a Collaborative Robot Using a Haptic Device**
+### 1. Indian Institute of Technology Madras
+**ANRF PAIR Project | Research Internship**
 
-- Worked with the Geomagic Touch haptic device.
-- Acquired and analysed Cartesian position data (X, Y, Z).
-- Studied haptic-based teleoperation of a Doosan collaborative robot.
-- Performed motion data logging and 3D trajectory visualization.
+- Worked on a research project involving haptic-device-based teleoperation.
+- Studied Cartesian position data and motion analysis.
+- Explored pose mapping for a collaborative robotic system.
+- Worked with data visualization and experimental analysis.
 
-**Technologies:** C++, Python, OpenHaptics, Pandas, Matplotlib.
+[View Project Repository](https://github.com/tejaswikavala/IITM-robotic-teleoperation)
 
-### IIT Tirupati — Research Intern
-**Project: Table Segmentation Using TableVectorNet**
+### 2. Indian Institute of Technology Tirupati
+**EHR Research Internship | Vision Technology Lab**
 
-- Worked on document image analysis and table segmentation.
-- Verified WTW and ICDAR2013 benchmark datasets.
-- Performed dataset statistics generation and preprocessing validation.
-- Supported model benchmarking and comparative evaluation.
-- Prepared research figures and technical documentation.
+- Worked on TableVectorNet-based table segmentation research.
+- Analysed benchmark datasets including WTW and ICDAR2013.
+- Performed dataset statistics and preprocessing validation.
+- Contributed to experimental analysis and research documentation.
 
-**Technologies:** Python, PyTorch, OpenCV, NumPy, Git and GitHub.
+[View Project Repository](https://github.com/tejaswikavala/IITT-TableVectorNet)
 
 ## 💻 Technical Skills
 
@@ -43,18 +43,19 @@ Expected Graduation: 2028
 - **Data Analysis:** NumPy, Pandas, Matplotlib
 - **Tools:** Git, GitHub, VS Code
 
-##  Areas of Interest
+## 🎯 Areas of Interest
 
 - Artificial Intelligence
 - Machine Learning
 - Computer Vision
-- Emerging Technologies
+- Deep Learning
 - Research and Development
 
-## 🔗 Connect With Me
+## 🤝 Connect With Me
 
-- **LinkedIn:** [Tejaswi Kavala](https://www.linkedin.com/in/tejaswi-kavala-961b04347/)
+- **LinkedIn:** [Tejaswi Kavala](https://www.linkedin.com/in/tejaswi-kavala-961b0434)
 - **GitHub:** [@tejaswikavala](https://github.com/tejaswikavala)
 
+---
 
 *Always learning, building and exploring new possibilities.*
